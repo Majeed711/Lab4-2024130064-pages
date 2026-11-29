@@ -1,0 +1,9 @@
+site_name: ALSAYARI ABDULMAJEED YASLAM S 的个人主页
+site_url: https://Majeed711.github.io/Lab4-2024130064-pages/
+site_description: 哈尔滨工业大学学生的课程实践与学习记录
+theme:
+  name: material
+  language: zh
+nav:
+  - 首页: index.md
+  - 课程项目: projects.md
